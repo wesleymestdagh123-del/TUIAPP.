@@ -1,0 +1,120 @@
+@import "https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css";
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: #f3f4f6;
+}
+
+#root > div {
+  width: 360px;
+  max-width: 360px;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+.fixed.left-1\/2 {
+  width: 360px !important;
+}
+.fixed.bottom-0 {
+  position: sticky !important;
+  bottom: 0 !important;
+  left: auto !important;
+  transform: none !important;
+  width: 100% !important;
+  max-width: 360px !important;
+}
+#root {
+  width: 100vw !important;
+  min-width: 100vw !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+#root > div {
+  width: 360px !important;
+  min-width: 360px !important;
+  max-width: 360px !important;
+}
+
+#root > div > div {
+  width: 360px !important;
+  min-width: 360px !important;
+  max-width: 360px !important;
+}
+
+main,
+main.px-4,
+main.px-2,
+.pb-24,
+.bg-white {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.fixed.bottom-0 {
+  position: sticky !important;
+  left: 0 !important;
+  transform: none !important;
+  width: 360px !important;
+  min-width: 360px !important;
+  max-width: 360px !important;
+}
+button.rounded-full {
+  min-height: 44px;
+}
+
+button.bg-blue-600,
+button.border-blue-600 {
+  padding: 12px 18px !important;
+  border-radius: 9999px !important;
+}
+
+.fixed.bottom-0 button {
+  padding: 0 !important;
+  min-height: auto !important;
+}
+
+.absolute.top-10.left-4,
+.absolute.top-11.left-4 {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 9999px !important;
+  background: white !important;
+  z-index: 50 !important;
+  font-size: 28px !important;
+}
+.phone-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.phone-scroll::-webkit-scrollbar {
+  display: none;
+}
+.phone-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overflow-x: hidden;
+}
+
+.phone-scroll::-webkit-scrollbar {
+  display: none;
+}.scroll-row {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scroll-row::-webkit-scrollbar {
+  display: none;
+}
